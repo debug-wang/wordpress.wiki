@@ -1,3 +1,5 @@
+参考教程二：http://www.jb51.net/cms/17128_all.html
+
 
 安装XAMPP
 创建本地数据库
